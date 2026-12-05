@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "afk_patrol",
+  "version": "${version}",
+  "name": "AFK Patrol",
+  "description": "Client-side configurable patrol automation.",
+  "authors": ["Huang"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.huang.afkpatrol.AFKPatrolClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.1.2",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
