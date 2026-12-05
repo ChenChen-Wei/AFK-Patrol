@@ -55,7 +55,7 @@
 
 ## 下載位置
 
-https://github.com/ChenChen-Wei/AFK-Patrol/releases/tag/V0.2.3
+https://github.com/ChenChen-Wei/AFK-Patrol/releases/download/V0.2.3/AFKPatrol-0.2.3.jar
 
 ## 使用注意事項
 
