@@ -1,2 +1,7 @@
-# AFK-Patrol
-A configurable automatic patrol mod for Minecraft Fabric.
+一款專為 Minecraft Java Edition 設計的 Fabric 客戶端自動巡邏模組。
+
+提供自訂巡邏座標、移動時間、循環巡邏及內建 GUI 設定介面，讓玩家能依照需求建立並執行自動巡邏路線。
+
+支援手動啟動與停止，並可透過快捷鍵快速操作。
+
+作者：辰辰
