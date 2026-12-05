@@ -53,6 +53,10 @@
 4. 將 `.jar` 檔案放入 Minecraft 的 `mods` 資料夾。
 5. 啟動 Minecraft，即可使用模組。
 
+## 下載位置
+
+https://github.com/ChenChen-Wei/AFK-Patrol/releases/tag/V0.2.3
+
 ## 使用注意事項
 
 - 本模組為客戶端模組。
