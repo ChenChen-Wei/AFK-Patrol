@@ -13,7 +13,7 @@
 | 項目 | 資訊 |
 |---|---|
 | 模組名稱 | AFK 巡邏（AFK Patrol） |
-| 目前版本 | 0.3.0 |
+| 目前版本 | 0.3.1 |
 | 遊戲版本 | Minecraft 26.1.2 |
 | 模組載入器 | Fabric |
 | 開發語言 | Java |
@@ -60,6 +60,7 @@
 
 ## 下載位置
 
+V0.3.1-https://github.com/ChenChen-Wei/AFK-Patrol/releases/download/V0.2.3/AFKPatrol-0.3.1.jar
 V0.3.0-https://github.com/ChenChen-Wei/AFK-Patrol/releases/download/V0.2.3/AFKPatrol-0.3.0.jar
 V0.2.3-https://github.com/ChenChen-Wei/AFK-Patrol/releases/download/V0.2.3/AFKPatrol-0.2.3.jar
 
@@ -71,6 +72,9 @@ V0.2.3-https://github.com/ChenChen-Wei/AFK-Patrol/releases/download/V0.2.3/AFKPa
 - 不同伺服器可能有不同的自動操作限制。
 
 ## 版本更新紀錄
+
+### v0.3.1
+- 修正部分GUI顯示內容
 
 ### v0.3.0
 - 新增自動記錄巡邏起點。
